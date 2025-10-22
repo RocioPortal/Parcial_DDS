@@ -1,0 +1,23 @@
+Archivos compilados de Python
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+Entorno Virtual
+.venv/
+venv/
+ENV/
+
+Carpetas de configuración de IDEs
+.idea/
+.vscode/
+
+Archivos de datos generados por la aplicación
+data/
+*.dat
+
+Archivos y carpetas de testing
+.coverage
+.pytest_cache/
+htmlcov/
